@@ -39,6 +39,8 @@ threads.size       | int  | The number of threads to use
 
 twitter.max_requests | int | TODO figure out what this is for
 
+history.end_rip_after_already_seen | int | The max number of times download a url will fail with "Already downloaded" before the rip stops.
+
 twitter.auth       | String | Twitter API key (Base64'd)
 
 tumblr.auth        | String | Tumblr API key
