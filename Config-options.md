@@ -1,6 +1,14 @@
 # A list of all of ripmes config options and what they do
 ### To change these option on your ripme install edit the rip.properties file
 
+The config file is at
+
+%LOCALAPPDATA%\ripme on Windows
+
+$HOME/.config/ripme on *Nix
+
+$HOME/Library/Application Support/ripme on MacOS
+
 file.overwrite     | bool | If true ripme will overwrite existing files rather than skip them
 
 clipboard.autorip  | bool | If true ripme will try to download any links in the clip board
