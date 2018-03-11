@@ -126,7 +126,7 @@ Throws: `IOException` if no next page can be retrieved.
 
 ---
 
-#### String normalizeUrl(String url)
+#### String normalizeUrl(String url) // Optional!
 
 Returns: The url that will be either written to or checked against the url history
 
