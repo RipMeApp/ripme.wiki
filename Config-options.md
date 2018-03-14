@@ -153,4 +153,8 @@ String
 
 TODO figure out what this is for
 
+### 8muses.use_short_names
 
+Bool
+
+If true ripme saves images from 8muses with only the page number as the filename
