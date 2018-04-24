@@ -158,3 +158,15 @@ TODO figure out what this is for
 Bool
 
 If true ripme saves images from 8muses with only the page number as the filename
+
+### proxy.http
+
+String
+
+HTTP Proxy (format [user:password]@host[:port]) WARNING: see https://stackoverflow.com/q/41505219 for HTTP Proxy with user/password
+
+### proxy.socks
+
+String
+
+SOCKS Proxy (format [user:password]@host[:port])
