@@ -170,3 +170,11 @@ HTTP Proxy (format [user:password]@host[:port]) WARNING: see https://stackoverfl
 String
 
 SOCKS Proxy (format [user:password]@host[:port])
+
+### lang
+
+String
+
+What language to use for ripmes UI
+
+Example to display the UI in German set lang to "de_DE"
