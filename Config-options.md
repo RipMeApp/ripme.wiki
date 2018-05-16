@@ -178,3 +178,11 @@ String
 What language to use for ripmes UI
 
 Example to display the UI in German set lang to "de_DE"
+
+### nhentai.blacklist.tags
+
+String
+
+A comma separated list of tags which if present on a nhentai album will cause ripme to skip it
+
+Example: Adding "nhentai.blacklist.tags = one,two, three" will cause ripme to skip any nhentai album with the tags one, two or three
