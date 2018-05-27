@@ -186,3 +186,11 @@ String
 A comma separated list of tags which if present on a nhentai album will cause ripme to skip it
 
 Example: Adding "nhentai.blacklist.tags = one,two, three" will cause ripme to skip any nhentai album with the tags one, two or three
+
+### ehentai.blacklist.tags
+
+String
+
+A comma separated list of tags which if present on a ehentai album will cause ripme to skip it
+
+Example: Adding "nhentai.blacklist.tags = one,two, three" will cause ripme to skip any ehentai album with the tags one, two or three
