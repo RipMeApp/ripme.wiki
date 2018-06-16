@@ -203,3 +203,21 @@ String
 A list of deviantart login cookies
 
 Example: auth=__0f9158aaec09f;auth_secure=__41d14dd0da101f411bb0%3;userinfo=__bf84ac233bfa8ae642e8%3B%7B%22use
+
+
+### furaffinity.cookies
+
+String
+
+A list of furaffinity login cookies
+
+Example: a=cookieA;b=cookieB
+
+
+### furaffinity.login
+
+Bool
+
+If true ripme will attempt to login to furaffinity before downloading any images
+
+Warning: If you haven't changed the furaffinity.cookies value to your own account ripme will log in using a shared account. Other users of this shared account maybe to able to see when you ripped from furaffinity and how many items you ripped.
