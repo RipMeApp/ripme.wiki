@@ -194,3 +194,12 @@ String
 A comma separated list of tags which if present on a ehentai album will cause ripme to skip it
 
 Example: Adding "nhentai.blacklist.tags = one,two, three" will cause ripme to skip any ehentai album with the tags one, two or three
+
+
+### deviantart.cookies
+
+String
+
+A list of deviantart login cookies
+
+Example: auth=__0f9158aaec09f;auth_secure=__41d14dd0da101f411bb0%3;userinfo=__bf84ac233bfa8ae642e8%3B%7B%22use
