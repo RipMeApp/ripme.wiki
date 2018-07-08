@@ -221,3 +221,10 @@ Bool
 If true ripme will attempt to login to furaffinity before downloading any images
 
 Warning: If you haven't changed the furaffinity.cookies value to your own account ripme will log in using a shared account. Other users of this shared account maybe to able to see when you ripped from furaffinity and how many items you ripped.
+
+
+### testing.always_try_to_update
+
+Bool
+
+If true ripme will always try to update even if it is the newest version
