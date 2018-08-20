@@ -228,3 +228,9 @@ Warning: If you haven't changed the furaffinity.cookies value to your own accoun
 Bool
 
 If true ripme will always try to update even if it is the newest version
+
+### remember.url_history
+
+Bool
+
+If true ripme will write the url of every file it downloads to a file and skip those urls in furture rips
