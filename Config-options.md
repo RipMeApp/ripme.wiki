@@ -233,4 +233,10 @@ If true ripme will always try to update even if it is the newest version
 
 Bool
 
-If true ripme will write the url of every file it downloads to a file and skip those urls in furture rips
+If true ripme will write the url of every file it downloads to a file and skip those urls in future rips
+
+### reddit.use_sub_dirs
+
+Bool
+
+If false the reddit ripper will not create any subdirs
