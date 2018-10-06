@@ -235,6 +235,12 @@ Bool
 
 If true ripme will always try to update even if it is the newest version
 
+### test.run_flaky_tests
+
+Bool
+
+If true all unit test will be run, including those that often fail due to network issues
+
 ### remember.url_history
 
 Bool
