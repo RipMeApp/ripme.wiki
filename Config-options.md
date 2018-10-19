@@ -129,6 +129,8 @@ int
 
 The max number of times download a url will fail with "Already downloaded" before the rip stops.
 
+Note: To use this feature remember.url_history must be set to true
+
 ### twitter.auth
 
 String
