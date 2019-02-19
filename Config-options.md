@@ -272,3 +272,23 @@ The following strings are replaced before the command is run
 %path% : the path to the album folder
 
 %url% : the url that was ripped
+
+
+### reddit.rip_by_upvote
+
+Bool
+
+If true then the reddit ripper will filter by votes
+
+### reddit.max_upvotes
+
+Int
+
+The max upvotes a post can have and still be ripped
+
+
+### reddit.min_upvotes
+
+Int
+
+The min upvotes a post can have and still be ripped
