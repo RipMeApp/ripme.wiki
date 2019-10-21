@@ -80,7 +80,6 @@ It's not the most friendly to read, but the most comprehensive list of supported
 - `vidble`
 - `Viddme`
 - `viewcomic`
-- `vine` - https://github.com/ripmeapp/ripme/commit/a0356c8e9b7cab6dd486de656256fde155478050
 - `vinebox` - https://github.com/ripmeapp/ripme/commit/8bfae563d273cf42a7608a3d56c5f730ce4a6034
 - `vk.com` (images, albums, video, and video albums) https://github.com/ripmeapp/ripme/commit/d51ad485f65416acdd5bd69a84a386fc46ca550e https://github.com/ripmeapp/ripme/commit/e5906db588b4650288a7b548c03fd095f887c1d0
 - `Webtoons`
