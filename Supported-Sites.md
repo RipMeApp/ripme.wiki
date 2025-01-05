@@ -114,3 +114,43 @@ It's not the most friendly to read, but the most comprehensive list of supported
 * See [RipMeApp/RipMe#38](https://github.com/RipMeApp/ripme/issues/38) for the latest requests.
 
 This page will be updated soon to include the full list of supported sites.
+
+---
+
+# Previously Supported Sites
+
+Just for fun, let's give ourselves credit for things that used to work and have since been removed due to the ever-changing nature of the internet.
+
+These sites were supported in the past but have been removed, usually because the site broke, changed in a way that there's no longer content to download, or went offline. This list is best-effort only, because it's a little difficult to be sure we've found absolutely everything that's ever been removed from the project, mostly doing this based on commit messages that said "remove" or some variation on that.
+
+Sites are listed in reverse chronological order of removal.
+
+Note that many of these sites have been replaced with spam, so we don't recommend visiting the URLs. We've replaced parts of the URLs in the list below to make accidental visits unlikely.
+
+- StickyXXXRipper - [ ab6744d2 ] 2025-01-05 - Removed StickyXXXRipper - stickyxxx[dot]com is permanently offline
+- artalley[dot]social - [ b0042145 ] 2025-01-05 - Remove ArtAlleyRipper - artalley[dot]social is permanently offline
+- hbrowse - [ ac6cbf81 ] 2025-01-05 - Remove HBrowseRipper - hbrowse[dot]com permanently offline
+- tamindirmp3 - [ 552f78d4 ] 2025-01-05 - Remove tamindirmp3 Ripper - as far as I can tell the site has changed such that there is no longer static content to download
+- Aerisdies - [ 1e5472ca ] 2025-01-04 - Remove AerisdiesRipper - site is gone; has been offline since 2021
+- PorncomixDotOne - [ 82ef20ac ] 2021-04-11 - remove PorncomixDotOneRipper, #24
+- Drawcrowd - [ 08582707 ] 2021-04-11 - remove DrawcrowdRipper, #24
+- rajce - [ 65c18649 ] 2018-09-14 - Removed ripper for dead site
+- loveroms - [ fc8e331c ] 2018-08-27 - Removed loveroms ripper and unit test
+- vine - [ f36a4dfd ] 2018-05-06 - Removed vine ripper
+- imagearn - [ ce972af4 ] 2018-02-09 - Removed ripper and tests for imagearn as the site is only only returning 403 errors
+- gwarchives - [ d36d3bc3 ] 2018-02-07 - Remove ripper and tests for gwarchives[dot]com and hushpix[dot]com
+- hushpix - [ d36d3bc3 ] 2018-02-07 - Remove ripper and tests for gwarchives[dot]com and hushpix[dot]com
+- Supertangas - [ 1000fb78 ] 2017-11-21 - Removed SupertangasRipper (no longer any static content to download)
+- Mediacrush - [ d1aad83d ] 2017-11-21 - Removed MediacrushRipper (permanently down)
+- Fapproved - [ 0afe0377 ] 2017-11-21 - Removed FapprovedRipper (permanently down)
+- Datwin - [ 14b35a00 ] 2017-11-21 - Remove DatwinRipper (datw[dot]in permanently down)
+- Cheeby - [ 46e2ce07 ] 2017-11-21 - Remove CheebyRipper (cheeby[dot]com permanently down)
+- Butttoucher - [ 7ee18bea ] 2017-11-21 - Remove ButttoucherRipper (butttoucher[dot]com is permanently down)
+- Gifyo - [ d64282ed ] 2017-11-21 - Fix #115: Remove GifyoRipper (gifyo[dot]com no longer exists)
+- Finebox[dot]co - [ b296137b ] 2017-11-21 - Fix #242: Remove broken and not valuable FineboxRipper (#245)
+- ImageStash - [ dffe9a40 ] 2017-11-21 - ImageStash[dot]com is permanently down: remove ImagestashRipper
+- Minus - [ 036cff3a ] 2017-04-25 - Removed MinusRipper (dead website)
+- Gonewild - [ 7aefba9d ] 2015-12-19 - Gonewild ripper - archive website down for good.
+- rarchives - [ 7aefba9d ] 2015-12-19 - i.rarchives[dot]com ripper - also down for good.
+- Seenive - [ 7aefba9d ] 2015-12-19 - Seenive - down for good.
+- Beeg [ 7aefba9d ] 2015-12-19 - Beeg - Changed their encryption scheme to something fierce.
