@@ -1,6 +1,12 @@
 It's not the most friendly to read, but the most comprehensive list of supported sites and functionality can be found in the `rippers` directory itself: https://github.com/ripmeapp/ripme/tree/master/src/main/java/com/rarchives/ripme/ripper/rippers
 
-#### Supported sites + commits:
+# New Ripper Request Threads
+
+* See [4pr0n/ripme#8](https://github.com/4pr0n/ripme/issues/8) for original updated list and requests.
+* See [4pr0n/ripme#502](https://github.com/4pr0n/ripme/issues/502) for newer requests.
+* See [RipMeApp/RipMe#38](https://github.com/RipMeApp/ripme/issues/38) for the latest requests.
+
+# Supported sites + commits:
 
 - `4chan` and other `*chans` - Supported in https://github.com/ripmeapp/ripme/commit/cfb99e0cbb4f21445c32b118fc4b5939aed21469
 - `8muses` - https://github.com/ripmeapp/ripme/commit/14afa9695ceee43cb255055b1bd7f935a7833dcb
@@ -89,7 +95,7 @@ It's not the most friendly to read, but the most comprehensive list of supported
 - `Youporn`
 - `Zizki`
 
-#### List from README
+## List from README
 
 * imgur
 * twitter
@@ -108,10 +114,6 @@ It's not the most friendly to read, but the most comprehensive list of supported
 * deviantart
 * xhamster
 * (more)
-
-* See [4pr0n/ripme#8](https://github.com/4pr0n/ripme/issues/8) for original updated list and requests.
-* See [4pr0n/ripme#502](https://github.com/4pr0n/ripme/issues/502) for newer requests.
-* See [RipMeApp/RipMe#38](https://github.com/RipMeApp/ripme/issues/38) for the latest requests.
 
 This page will be updated soon to include the full list of supported sites.
 
