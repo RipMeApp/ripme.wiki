@@ -2,9 +2,10 @@ It's not the most friendly to read, but the most comprehensive list of supported
 
 # New Ripper Request Threads
 
-* See [4pr0n/ripme#8](https://github.com/4pr0n/ripme/issues/8) for original updated list and requests.
-* See [4pr0n/ripme#502](https://github.com/4pr0n/ripme/issues/502) for newer requests.
-* See [RipMeApp/RipMe#38](https://github.com/RipMeApp/ripme/issues/38) for the latest requests.
+* See [4pr0n/ripme#8](https://github.com/4pr0n/ripme/issues/8) for original updated list and requests (closed).
+* See [4pr0n/ripme#502](https://github.com/4pr0n/ripme/issues/502) for round 2 of requests (closed).
+* See [RipMeApp/RipMe#38](https://github.com/RipMeApp/ripme/issues/38) for round 3 of requests (closed).
+* See [RipMeApp/RipMe#2068](https://github.com/RipMeApp/ripme/issues/2068) for round 4 of requests (current).
 
 # Supported sites + commits:
 
