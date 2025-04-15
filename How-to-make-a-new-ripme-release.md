@@ -4,21 +4,21 @@
 
 ## Create the Release
 
-edit draft release `develop build main` the following way:
-1. create a new tag with version from ripme filename, e.g. 2.1.12-7-d0b97acd
-1. set the title to same name
-1. set previous tag to release tag before, e.g.  2.1.11-20-ca96ce88
+edit draft release `development build main` the following way:
+1. Go to https://github.com/RipMeApp/ripme/releases/tag/latest-main and click "edit"
+1. In git create a new tag with version from ripme filename, e.g. 2.1.12-7-d0b97acd, and push it to the repo
+1. Refresh the draft release page to pick up the new tag you pushed in the tags drop-down menu
+1. set the tag to the tag you just created and set the previous tag to the previous release tag before, e.g. 2.1.11-20-ca96ce88
+1. set the title to same name as the tag (like previous releases)
 1. press `generate release notes` button
 1. edit release text as appropriate
 1. save
 
 Another version of instructions that worked for @metaprime:
 - Push latest-main to the version you will want to publish, and wait a few minutes for automation to finish running the build
-- Go to https://github.com/RipMeApp/ripme/releases
-- Find development build main
-- Click the "Edit" button
+- Go to https://github.com/RipMeApp/ripme/releases/tag/latest-main and click "edit"
 - Note the version in the filename for the .jar
-- Push a tag with that version number
+- In git, create and push a tag with that version number
 - Update the tag on the release to that version numbered tag that matches the .jar's name
 - Change the title on the release to match
 - Uncheck "set as a pre-release"
@@ -30,7 +30,7 @@ Another version of instructions that worked for @metaprime:
 then, prepare the repo for update check, and next release:
 1. edit ripme.json, enter new hash, version and short description, and commit
    1. Get the hash by downloading the file and computing a sha256 hash
-1. set the base tag for next release verison calculation, e.g. 2.1.13 on this commit
+1. set the base tag for next release version calculation, e.g. 2.1.13 on this commit
 1. push tag and commit
 1. remove old base tag, not needed any more, e.g. 2.1.12
 
